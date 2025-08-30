@@ -1,0 +1,8 @@
+    .glass {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .hero-gradient {
+      background: linear-gradient(135deg, rgba(25, 118, 210, .08), rgba(25, 118, 210, .02));
+    }

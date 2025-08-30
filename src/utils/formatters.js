@@ -1,0 +1,1 @@
+    export const fmtCurrency = (n) => `$${Number(n || 0).toLocaleString()}`
